@@ -1,0 +1,1 @@
+Views and information expressed in this wiki are my own and do no necessarily reflect those of my employer, the International House of Radio, its member stations, or lackeys. [Anyone](https://curtcox.com/) who says [otherwise](https://github.com/curtcox/wiki/wiki) needs to produce extensive and compelling evidence to the contrary.
